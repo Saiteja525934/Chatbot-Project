@@ -1,12 +1,59 @@
-# React + Vite
+# 🤖 Chatbot Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple chat application built with React and Vite. Type a message and the chatbot replies in the chat window.
 
-Currently, two official plugins are available:
+Your messages and the bot's replies appear as a conversation, and the screen updates instantly using React state.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I built this project to practise React components, the `useState` hook and setting up an app with Vite.
 
-## Expanding the ESLint configuration
+## 🚀 Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Try the chatbot : http://localhost:5173/
+
+## ✨ Features
+
+- Send messages and receive chatbot replies
+- Separate display of user and bot messages
+- Chat updates instantly using React state
+- Component-based structure
+
+## 🛠️ Tech Stack
+
+- React 19
+- Vite 6
+- JavaScript (ES6+)
+- CSS3
+- SuperSimpleDev: https://www.npmjs.com/package/supersimpledev chatbot library
+- ESLint
+
+## 📂 Folder Structure
+
+```
+Chatbot-Project/
+├── src/               # React components and styles
+├── index.html
+├── package.json
+├── vite.config.js
+└── eslint.config.js
+```
+
+## 📥 Getting Started
+
+You need Node.js : https://nodejs.org installed.
+
+```bash
+git clone https://github.com/Saiteja525934/Chatbot-Project.git
+cd Chatbot-Project
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173/ in your browser.
+
+## 👨‍💻 Author
+
+**Sai Teja Telu**
+Python & ReactJS Developer
+
+- GitHub: [Saiteja525934](https://github.com/Saiteja525934)
+- LinkedIn:[Sai Teja Telu](https://www.linkedin.com/in/saiteja-telu-b49751384/)
