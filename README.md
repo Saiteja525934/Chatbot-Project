@@ -56,3 +56,4 @@ Then open http://localhost:5173/ in your browser.
 Python & ReactJS Developer
 
 - GitHub: [Saiteja525934](https://github.com/Saiteja525934)
+- LinkedIn:[Sai Teja Telu](https://www.linkedin.com/in/saiteja-telu-b49751384/)
