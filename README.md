@@ -8,7 +8,7 @@ I built this project to practise React components, the `useState` hook and setti
 
 ## 🚀 Live Demo
 
-Try the chatbot : http://localhost:5173/
+Try the chatbot : https://saiteja525934.github.io/Chatbot-Project/
 
 ## ✨ Features
 
@@ -48,7 +48,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173/ in your browser.
+Then open https://saiteja525934.github.io/Chatbot-Project/ in your browser.
 
 ## 👨‍💻 Author
 
