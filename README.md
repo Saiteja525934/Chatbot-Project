@@ -10,6 +10,18 @@ I built this project to practise React components, the `useState` hook and setti
 
 Try the chatbot : https://saiteja525934.github.io/Chatbot-Project/
 
+## Screenshots
+**Guiding Users to Available Features**
+
+<img width="1857" height="970" alt="Screenshot 2026-12-29 104516" src="https://github.com/user-attachments/assets/60ad4b9c-32f6-4d0d-a61e-a00aed15eb47" />
+
+
+
+**Chatbot Commands: Coin Flip, Today's Date and Dice Roll**
+
+<img width="1857" height="973" alt="Screenshot 2026-12-29 104317" src="https://github.com/user-attachments/assets/77347146-b5ff-4111-8a1d-a40d0130ecbb" />
+
+
 ## ✨ Features
 
 - Send messages and receive chatbot replies
